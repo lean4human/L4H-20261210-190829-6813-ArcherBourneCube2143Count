@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-190829-6813-ArcherBourneCube2143Count",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, is the number of permutations $\\pi\\in S_n$ avoiding both $312$ and $321$ and whose cube $\\pi^3$ avoids $2143$ equal to the number of ordered compositions $d=(d_1,\\ldots,d_m)$ of $n$ with at most one part outside $\\{1,3\\}$? Equivalently, is $|\\{\\pi\\in S_n: \\pi\\text{ avoids }312,321,\\ \\pi^3\\text{ avoids }2143\\}|=|\\{d\\models n: |\\{i:d_i\\notin\\{1,3\\}\\}|\\le 1\\}|$?",
+          "title": "Archer–Bourne conjecture on counting (312, 321 : ∅ : 2143)-avoiding permutations",
+          "value": "The equality translates restrictions on a permutation and its cube into a condition on exceptional parts of a positive ordered composition."
+        },
+        "zh": {
+          "statement": "对于每个正整数 $n$，同时回避模式 $312$ 和 $321$ 且其立方 $\\pi^3$ 回避 $2143$ 的 $n$ 元排列 $\\pi$ 的个数，是否等于 $n$ 的有序正整数组成 $d=(d_1,\\ldots,d_m)$ 中至多有一个部件不属于 $\\{1,3\\}$ 的组成个数？即 $|\\{\\pi\\in S_n:\\ \\pi\\text{ 回避 }312,321,\\ \\pi^3\\text{ 回避 }2143\\}|=|\\{d\\models n:|\\{i:d_i\\notin\\{1,3\\}\\}|\\le 1\\}|$ 是否恒成立？",
+          "title": "Archer–Bourne 的 (312, 321 : ∅ : 2143) 链回避排列计数猜想",
+          "value": "该等式将排列及其立方的模式回避条件转化为有序正整数组成中的例外部件条件。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kassie Archer",
+          "Noel Bourne"
+        ],
+        "locator": "Section 5, “Further directions and open questions”, p. 13, first paragraph, unnumbered conjecture beginning “For example, based on the ideas similar to the ones in this paper”. Classical permutation avoidance is defined in Section 1, p. 1, and compositions of n in Section 2, p. 2.",
+        "path": "README.md",
+        "prior_credit": "Archer and Bourne posed the counting conjecture and established the decomposition in Lemma 3.1. The TrureTuring project established the restricted bijection and proved the counting equality in card_avoids_312_321_cube_2143_eq_compositions at commit 5f1bb01d92f79c036c93b564d2a7931573620ef4.",
+        "revision": "910e0234e74f8ecc81081bd285d10bc928b3cd1e",
+        "sha256": "0626dbf8ce55a0ac1452d1ea3cfddc104264a81bc8442ea5fb2206a467285eb9"
+      },
+      "state": "preparing",
+      "target_digest": "00451108a0b2f88e0b2f45231bd9822b3c6a9103e0a3bca886524e846f3a3dfd"
+    }
+  }
 }
