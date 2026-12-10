@@ -24,6 +24,30 @@
           "value": "该等式将排列及其立方的模式回避条件转化为有序正整数组成中的例外部件条件。"
         }
       },
+      "review": {
+        "boundary_cases": "The domain includes n=1 and all smaller sizes than the forbidden patterns. The finite position embeddings and four-position condition then correctly implement automatic avoidance. Zero or one exceptional part qualifies.",
+        "correspondence": {
+          "conclusion": "The number of admissible permutations equals the number of all ordered compositions of the same n satisfying the indexed exception bound, exactly as in the source.",
+          "correspondence": "The two Finset.univ filters and their outer cardinalities implement the two sets displayed in the frozen manuscript. The inner filter counts indexed parts whose sizes differ from both 1 and 3.",
+          "definitions": "The paper’s Section 1 defines classical relative-order containment and Section 2 defines ordered positive compositions. Fin n relabels [n] by subtracting one. The 2143 rank test is written as four increasing positions and strict value inequalities.",
+          "hypotheses": "Every positive integer n is included, with simultaneous classical avoidance of 312 and 321 and avoidance of 2143 in the cube. The square is unrestricted. The composition type carries positive parts and total n.",
+          "reviewer": "site-review-z2s95Y_XT50pj97aZu-qeLSHo2xUPxRdDiBCPi7S1bY",
+          "scope": "This is the complete explicitly stated cube conjecture. The separately posed square recurrence and general enumeration directions are independently located in Section 5, pages 13–14. The fixed later proof has the same equality for all natural n.",
+          "source_statement": "Archer and Bourne, arXiv:2505.05218v3, Section 5 page 13, fixed extracted text lines 683–686, explicitly conjecture equality for the chain (312,321 : ∅ : 2143) and compositions with at most one part outside 1 or 3."
+        },
+        "dependencies": "Target imports Mathlib and defines its pattern predicates and constants itself. The subsequent proof is pinned separately and its adapter will be compiled and verified by the topic CI.",
+        "domains": "Natural n with 0<n, Equiv.Perm (Fin n), finite ordered embeddings of pattern positions and Composition n with indexed positive blocks range over the exact source objects.",
+        "evidence": {
+          "audit_sha256": "8cb4f4493ea1465143395148ffeea83196c461831a64a8c0f6688d4ccfaeaec6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "99f1393efe4991fbfa10360cefeb80ff870608359c6a612ab615a5564621af10"
+        },
+        "nonvacuity": "Positive sizes exist. For every positive n the identity permutation and the composition of n ones are members of their respective filters. The statement compares actual cardinalities.",
+        "preparer": "site-publication-910e0234e74f8ecc81081bd285d10bc928b3cd1e",
+        "reviewer": "site-review-z2s95Y_XT50pj97aZu-qeLSHo2xUPxRdDiBCPi7S1bY",
+        "source_sha256": "0626dbf8ce55a0ac1452d1ea3cfddc104264a81bc8442ea5fb2206a467285eb9",
+        "target_digest": "00451108a0b2f88e0b2f45231bd9822b3c6a9103e0a3bca886524e846f3a3dfd"
+      },
       "source": {
         "authors": [
           "Kassie Archer",
@@ -35,7 +59,7 @@
         "revision": "910e0234e74f8ecc81081bd285d10bc928b3cd1e",
         "sha256": "0626dbf8ce55a0ac1452d1ea3cfddc104264a81bc8442ea5fb2206a467285eb9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "00451108a0b2f88e0b2f45231bd9822b3c6a9103e0a3bca886524e846f3a3dfd"
     }
   }
