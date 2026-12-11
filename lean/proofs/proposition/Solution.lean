@@ -20,10 +20,22 @@ private theorem archerBourneContains2143_eq {n : ℕ} (p : Fin n → Fin n) :
   · rintro ⟨a, b, c, d, h⟩
     exact ⟨a, b, c, d, by grind⟩
 
+private theorem archerBournePattern312_eq : archerBournePattern312 = pattern312 := by
+  apply Equiv.ext
+  intro i
+  unfold archerBournePattern312 pattern312
+  rfl
+
+private theorem archerBournePattern321_eq : archerBournePattern321 = pattern321 := by
+  apply Equiv.ext
+  intro i
+  unfold archerBournePattern321 pattern321
+  rfl
+
 theorem wishpool_solution : wishpool_target_prop := by
   classical
   intro n _hn
   simpa only [Avoids312, Avoids321, archerBourneContains_eq,
-    archerBourneContains2143_eq, archerBournePattern312,
-    archerBournePattern321, pattern312, pattern321] using
+    archerBourneContains2143_eq, archerBournePattern312_eq,
+    archerBournePattern321_eq] using
     card_avoids_312_321_cube_2143_eq_compositions n
